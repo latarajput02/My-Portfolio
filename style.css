@@ -10,16 +10,16 @@ html {
 }
 
 :root {
-    --bg: #0B1F14;
-    --surface: #1E3A2E;
-    --text: #F4F1E1;
-    --muted: #D7B899;
-    --accent: #B6FF7A;
-    --sage: #A7C957;
-    --secondary: #4FD1C5;
-    --mint: #6EE7B7;
+    --bg: #0B132B;
+    --surface: #1C2541;
+    --text: #F1F5F9;
+    --muted: #B8C5D6;
+    --accent: #38BDF8;
+    --sage: #60A5FA;
+    --secondary: #818CF8;
+    --mint: #38BDF8;
     --peach: #F6B88B;
-    --border: rgba(167, 201, 87, 0.22);
+    --border: rgba(96, 165, 250, 0.22);
 }
 
 body {
@@ -36,7 +36,7 @@ header {
     position: sticky;
     top: 0;
     z-index: 100;
-    border-bottom: 1px solid rgba(167, 201, 87, 0.16);
+    border-bottom: 1px solid rgba(96, 165, 250, 0.16);
 }
 
 .navbar {
@@ -204,7 +204,7 @@ header {
     background-position: center;
     background-repeat: no-repeat;
     border: 4px solid var(--sage);
-    box-shadow: 0 0 70px rgba(182, 255, 122, 0.22);
+    box-shadow: 0 0 70px rgba(56, 189, 248, 0.25);
 }
 
 .floating-card {
@@ -269,7 +269,7 @@ header {
 
 .about-details div {
     padding: 13px 0;
-    border-bottom: 1px solid rgba(167, 201, 87, 0.16);
+    border-bottom: 1px solid rgba(96, 165, 250, 0.16);
     color: var(--muted);
 }
 
@@ -284,7 +284,7 @@ header {
 /* Skills */
 .skills-section {
     max-width: 100%;
-    background: #11281B;
+    background: #111B36;
 }
 
 .skills-section > * {
@@ -373,7 +373,7 @@ header {
 
 .completed {
     color: var(--mint);
-    background: rgba(110, 231, 183, 0.14);
+    background: rgba(56, 189, 248, 0.14);
 }
 
 .in-progress {
@@ -415,11 +415,11 @@ header {
 footer {
     text-align: center;
     padding: 25px;
-    background: #07150D;
+    background: #060B19;
     color: var(--muted);
     font-size: 13px;
     line-height: 2;
-    border-top: 1px solid rgba(167, 201, 87, 0.12);
+    border-top: 1px solid rgba(96, 165, 250, 0.12);
 }
 
 footer i.fa-heart {
@@ -473,7 +473,7 @@ footer i.fa-heart {
         align-items: center;
         gap: 20px;
         padding: 25px;
-        border-bottom: 1px solid rgba(167, 201, 87, 0.16);
+        border-bottom: 1px solid rgba(96, 165, 250, 0.16);
     }
 
     .nav-links.active {
